@@ -5,7 +5,6 @@ projectId: "luminachat-78858",
 storageBucket: "luminachat-78858.firebasestorage.app",
 messagingSenderId: "1050658177210",
 appId: "1:1050658177210:web:65876e5e6c5c00735b4283"
-
 };
 const chaveRecaptcha = "SUA_CHAVE_DE_SITE_RECAPTCHA";
 let conversa;
